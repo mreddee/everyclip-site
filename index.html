@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EveryClip Support</title>
+  <meta name="description" content="EveryClip is a clipboard history for the Mac. Press Control-Command-V to see everything you copied and paste it again.">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="index.html"><img src="favicon.png" alt="">EveryClip</a>
+      <nav>
+        <a href="index.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <img src="icon.png" alt="EveryClip app icon">
+      <h1>EveryClip</h1>
+      <p>A clipboard history for your Mac. Everything you copy is one shortcut away.</p>
+    </section>
+
+    <section class="card">
+      <h2>What EveryClip does</h2>
+      <p>EveryClip lives in the menu bar and remembers what you copy: text, images,
+        screenshots and files. Open it from anywhere, pick an item, and it is pasted
+        into the app you are using.</p>
+      <ul>
+        <li><strong>Clips</strong>: your last 100 copied items, newest first, with search.</li>
+        <li><strong>Favorites</strong>: star any clip to keep it for as long as you like.</li>
+        <li><strong>Emoji</strong> and <strong>Symbols</strong>: insert characters such as 😀, →, ⌘ or € with a click.</li>
+      </ul>
+      <p>Everything stays on your Mac. See the <a href="privacy.html">privacy policy</a>.</p>
+    </section>
+
+    <section class="card highlight">
+      <h2>The shortcut</h2>
+      <p class="shortcut"><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd></p>
+      <p>Press Control-Command-V to open EveryClip next to the pointer. Use the arrow keys
+        and Return, or click an item, to paste it. Press Esc or the shortcut again to close.</p>
+    </section>
+
+    <section class="card">
+      <h2>Install</h2>
+      <ol>
+        <li>Open the EveryClip disk image and drag <strong>EveryClip</strong> to the
+          <strong>Applications</strong> folder. If you got EveryClip from the Mac App Store,
+          it is already installed.</li>
+        <li>Open EveryClip from Applications. Its icon appears in the menu bar.</li>
+        <li>Allow EveryClip in <strong>System Settings › Privacy &amp; Security › Accessibility</strong>
+          when macOS asks (see <a href="#permissions">Permissions</a>).</li>
+        <li>Optional: choose <strong>Open at Login</strong> from the EveryClip menu in the menu bar.</li>
+      </ol>
+      <p class="muted">EveryClip requires macOS 13 Ventura or later and runs natively on Apple silicon and Intel Macs.</p>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2>Permissions</h2>
+      <h3>Accessibility</h3>
+      <p>macOS lets an app react to a keyboard shortcut pressed in other apps, and type
+        <kbd>⌘</kbd> <kbd>V</kbd> on your behalf, only with this permission. EveryClip uses it
+        for exactly two things: to open when you press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd>,
+        and to paste the item you choose. It does not record what you type.</p>
+      <p>Without the permission you can still open EveryClip from the menu bar icon; the item
+        you choose is copied, and you paste it yourself with <kbd>⌘</kbd> <kbd>V</kbd>.</p>
+      <h3>Clipboard</h3>
+      <p>EveryClip reads the clipboard to build your history. Content that password managers
+        mark as confidential is not saved.</p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>The shortcut stopped working after an update.</summary>
+        <p>macOS can treat an updated app as a new one and silently drop its Accessibility
+          permission, even if EveryClip still appears switched on. Open
+          <strong>System Settings › Privacy &amp; Security › Accessibility</strong>, select
+          EveryClip, remove it with the <strong>–</strong> button, then choose
+          <strong>Grant Accessibility Permission…</strong> from the EveryClip menu and switch it
+          on again. The shortcut starts working within a few seconds; no restart is needed.</p>
+      </details>
+
+      <details>
+        <summary>The menu bar icon shows a warning triangle.</summary>
+        <p>EveryClip doesn’t have the Accessibility permission yet. Choose
+          <strong>Grant Accessibility Permission…</strong> from its menu and follow the steps above.</p>
+      </details>
+
+      <details>
+        <summary>Items are copied but not pasted.</summary>
+        <p>Pasting also needs the Accessibility permission. Check that EveryClip is switched on
+          in the Accessibility list, and that the app you are pasting into accepts
+          <kbd>⌘</kbd> <kbd>V</kbd> at that moment.</p>
+      </details>
+
+      <details>
+        <summary>How do I keep a clip forever?</summary>
+        <p>Hover over it and click the star. Favorites have no limit and are not removed by
+          <strong>Clear All</strong>.</p>
+      </details>
+
+      <details>
+        <summary>How do I delete my history?</summary>
+        <p>Hover over a clip and click × to delete it, or use <strong>Clear All</strong> at the
+          bottom of the Clips tab (favorites are kept). To remove everything, including
+          favorites, quit EveryClip and delete the folder
+          <code>~/Library/Application Support/EveryClip</code>.</p>
+      </details>
+
+      <details>
+        <summary>Does EveryClip save passwords?</summary>
+        <p>No. Password managers mark the passwords they copy as confidential, and EveryClip
+          skips that content.</p>
+      </details>
+
+      <details>
+        <summary>How do I uninstall EveryClip?</summary>
+        <p>Quit EveryClip from its menu, move it from Applications to the Trash, and delete
+          <code>~/Library/Application Support/EveryClip</code> if you also want to remove your history.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Questions, problems or ideas? Write to
+        <a href="mailto:everyclip2026@gmail.com">everyclip2026@gmail.com</a>.
+        Please include your macOS version and the EveryClip version (shown in the App Store or in
+        Finder › Get Info).</p>
+    </section>
+
+    <footer>
+      © 2026 Edoardo Giannelli
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
