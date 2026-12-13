@@ -42,6 +42,7 @@
       <p class="shortcut"><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd></p>
       <p>Press Control-Command-V to open EveryClip next to the pointer. Use the arrow keys
         and Return, or click an item, to paste it. Press Esc or the shortcut again to close.</p>
+      <p>The shortcut works right away and needs no permission.</p>
     </section>
 
     <section class="card">
@@ -51,8 +52,9 @@
           <strong>Applications</strong> folder. If you got EveryClip from the Mac App Store,
           it is already installed.</li>
         <li>Open EveryClip from Applications. Its icon appears in the menu bar.</li>
-        <li>Allow EveryClip in <strong>System Settings › Privacy &amp; Security › Accessibility</strong>
-          when macOS asks (see <a href="#permissions">Permissions</a>).</li>
+        <li>To let EveryClip paste for you, turn it on in <strong>System Settings › Privacy &amp;
+          Security › Accessibility</strong> when macOS asks, then choose <strong>Restart Now</strong>
+          when EveryClip offers to restart (see <a href="#permissions">Permissions</a>).</li>
         <li>Optional: choose <strong>Open at Login</strong> from the EveryClip menu in the menu bar.</li>
       </ol>
       <p class="muted">EveryClip requires macOS 13 Ventura or later and runs natively on Apple silicon and Intel Macs.</p>
@@ -61,12 +63,19 @@
     <section class="card" id="permissions">
       <h2>Permissions</h2>
       <h3>Accessibility</h3>
-      <p>macOS lets an app react to a keyboard shortcut pressed in other apps, and type
-        <kbd>⌘</kbd> <kbd>V</kbd> on your behalf, only with this permission. EveryClip uses it
-        for exactly two things: to open when you press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd>,
-        and to paste the item you choose. It does not record what you type.</p>
-      <p>Without the permission you can still open EveryClip from the menu bar icon; the item
-        you choose is copied, and you paste it yourself with <kbd>⌘</kbd> <kbd>V</kbd>.</p>
+      <p>EveryClip uses this permission for one thing only: to paste the item you choose, by
+        pressing <kbd>⌘</kbd> <kbd>V</kbd> for you in the app you are using. It does not record
+        what you type.</p>
+      <p>macOS applies the permission the next time EveryClip opens, so EveryClip must be
+        restarted after you turn it on. It offers to do this for you; if you choose
+        <strong>Later</strong>, choose <strong>Allow EveryClip to Paste…</strong> from its menu
+        when you are ready.</p>
+      <p>Without the permission everything else works, including the shortcut: the item you
+        choose is copied, and you paste it yourself with <kbd>⌘</kbd> <kbd>V</kbd>.</p>
+      <h3>Screenshots</h3>
+      <p>New screenshots that macOS saves as files are added to your clips. In the Mac App Store
+        version this is off until you choose the folder where your screenshots are saved, with
+        <strong>Screenshots Off: Choose Folder…</strong> in the EveryClip menu.</p>
       <h3>Clipboard</h3>
       <p>EveryClip reads the clipboard to build your history. Content that password managers
         mark as confidential is not saved.</p>
@@ -76,26 +85,27 @@
       <h2>Frequently asked questions</h2>
 
       <details>
-        <summary>The shortcut stopped working after an update.</summary>
+        <summary>EveryClip stopped pasting after an update.</summary>
         <p>macOS can treat an updated app as a new one and silently drop its Accessibility
           permission, even if EveryClip still appears switched on. Open
           <strong>System Settings › Privacy &amp; Security › Accessibility</strong>, select
           EveryClip, remove it with the <strong>–</strong> button, then choose
-          <strong>Grant Accessibility Permission…</strong> from the EveryClip menu and switch it
-          on again. The shortcut starts working within a few seconds; no restart is needed.</p>
+          <strong>Allow EveryClip to Paste…</strong> from the EveryClip menu, switch it on again
+          and restart EveryClip. The shortcut keeps working in the meantime.</p>
       </details>
 
       <details>
         <summary>The menu bar icon shows a warning triangle.</summary>
-        <p>EveryClip doesn’t have the Accessibility permission yet. Choose
-          <strong>Grant Accessibility Permission…</strong> from its menu and follow the steps above.</p>
+        <p>EveryClip can’t paste for you yet. Choose <strong>Allow EveryClip to Paste…</strong>
+          from its menu and turn EveryClip on in the Accessibility list. If it is already on,
+          restart EveryClip: the permission takes effect only after a restart.</p>
       </details>
 
       <details>
         <summary>Items are copied but not pasted.</summary>
-        <p>Pasting also needs the Accessibility permission. Check that EveryClip is switched on
-          in the Accessibility list, and that the app you are pasting into accepts
-          <kbd>⌘</kbd> <kbd>V</kbd> at that moment.</p>
+        <p>Pasting needs the Accessibility permission. Check that EveryClip is switched on
+          in the Accessibility list, that you restarted EveryClip after switching it on, and that
+          the app you are pasting into accepts <kbd>⌘</kbd> <kbd>V</kbd> at that moment.</p>
       </details>
 
       <details>
@@ -108,8 +118,8 @@
         <summary>How do I delete my history?</summary>
         <p>Hover over a clip and click × to delete it, or use <strong>Clear All</strong> at the
           bottom of the Clips tab (favorites are kept). To remove everything, including
-          favorites, quit EveryClip and delete the folder
-          <code>~/Library/Application Support/EveryClip</code>.</p>
+          favorites, quit EveryClip and delete its data folder
+          (see <a href="privacy.html#location">where the data is stored</a>).</p>
       </details>
 
       <details>
@@ -120,8 +130,9 @@
 
       <details>
         <summary>How do I uninstall EveryClip?</summary>
-        <p>Quit EveryClip from its menu, move it from Applications to the Trash, and delete
-          <code>~/Library/Application Support/EveryClip</code> if you also want to remove your history.</p>
+        <p>Quit EveryClip from its menu and move it from Applications to the Trash. If you also
+          want to remove your history, delete its data folder
+          (see <a href="privacy.html#location">where the data is stored</a>).</p>
       </details>
     </section>
 

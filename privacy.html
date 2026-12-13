@@ -19,7 +19,7 @@
     </header>
 
     <h1 class="page">Privacy Policy</h1>
-    <p class="updated">Last updated: November 23, 2026</p>
+    <p class="updated">Last updated: December 13, 2026</p>
 
     <section class="card highlight">
       <h2>In short</h2>
@@ -31,16 +31,36 @@
       <h2>What EveryClip stores</h2>
       <p>To show your clipboard history, EveryClip saves on your Mac:</p>
       <ul>
-        <li>the text, images and file references you copy (up to the last 100 items);</li>
+        <li>the text, images and file references you copy;</li>
+        <li>the new screenshots that macOS saves as files while EveryClip is open: a copy of the
+          image, with the name and location of the original file;</li>
         <li>the items you mark as favorites;</li>
         <li>the emoji and symbols you used recently;</li>
-        <li>your settings.</li>
+        <li>your settings;</li>
+        <li>a small log file for troubleshooting, with the times EveryClip was opened, the status
+          of its permission, and technical messages that can include the location of a file. It
+          does not contain the text or images you copy.</li>
       </ul>
-      <p>This data is stored only in <code>~/Library/Application Support/EveryClip</code> in
-        your user account, plus the app’s standard preferences file. It never leaves your Mac
-        through EveryClip. Content that password managers mark as confidential is not saved.</p>
+      <p>The history keeps the last 100 items, including screenshots. Content that password
+        managers mark as confidential is not saved.</p>
+
+      <h3 id="location">Where the data is stored</h3>
+      <p>All of this stays in your user account and never leaves your Mac through EveryClip.</p>
+      <ul>
+        <li><strong>Version from the disk image:</strong> clips, favorites and images are in
+          <code>~/Library/Application Support/EveryClip</code>, and the log is
+          <code>~/Library/Logs/EveryClip.log</code>. Settings are in the app’s standard
+          preferences file.</li>
+        <li><strong>Mac App Store version:</strong> everything is inside the app’s own container,
+          <code>~/Library/Containers/com.edoardogiannelli.everyclip</code>. In it, clips,
+          favorites and images are in <code>Data/Library/Application Support/EveryClip</code>,
+          and the log is <code>Data/Library/Logs/EveryClip.log</code>.</li>
+      </ul>
+
+      <h3>Deleting your data</h3>
       <p>You can delete single items or clear the history from within the app at any time.
-        Deleting the folder above removes everything EveryClip has stored.</p>
+        Deleting the <code>EveryClip</code> folder above while EveryClip is closed removes all
+        your clips, favorites and images. The log can be deleted in the same way.</p>
     </section>
 
     <section class="card">
@@ -58,10 +78,15 @@
       <h2>Permissions</h2>
       <h3>Accessibility (or sending keystrokes to other apps)</h3>
       <p>macOS asks you to allow EveryClip in <strong>System Settings › Privacy &amp; Security ›
-        Accessibility</strong>. EveryClip needs it only to open when you press its shortcut,
-        Control-Command-V, while you are using another app, and to paste the item you choose by
-        sending Command-V to that app. It does not read the content of other apps or
-        record what you type.</p>
+        Accessibility</strong>. EveryClip needs it only to paste the item you choose, by sending
+        Command-V to the app you are using. It does not read the content of other apps or
+        record what you type. The Control-Command-V shortcut that opens EveryClip needs no
+        permission.</p>
+      <h3>Screenshots</h3>
+      <p>EveryClip looks for new screenshots in the folder where macOS saves them, usually the
+        Desktop, and adds them to your history. macOS may ask you to allow access to that folder.
+        In the Mac App Store version, EveryClip can read that folder only after you choose it
+        yourself from the EveryClip menu; until then, screenshots saved as files are not added.</p>
       <h3>Clipboard</h3>
       <p>EveryClip reads the clipboard to add what you copy to your history, and writes to it
         when you choose an item to paste. Clipboard content is kept only in the local history
