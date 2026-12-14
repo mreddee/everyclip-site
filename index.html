@@ -27,8 +27,8 @@
     <section class="card">
       <h2>What EveryClip does</h2>
       <p>EveryClip lives in the menu bar and remembers what you copy: text, images,
-        screenshots and files. Open it from anywhere, pick an item, and it is pasted
-        into the app you are using.</p>
+        screenshots and files. Open it from anywhere and pick an item: EveryClip
+        can paste it right into the app you are using, or just copy it for you.</p>
       <ul>
         <li><strong>Clips</strong>: your last 100 copied items, newest first, with search.</li>
         <li><strong>Favorites</strong>: star any clip to keep it for as long as you like.</li>
@@ -41,7 +41,7 @@
       <h2>The shortcut</h2>
       <p class="shortcut"><kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd></p>
       <p>Press Control-Command-V to open EveryClip next to the pointer. Use the arrow keys
-        and Return, or click an item, to paste it. Press Esc or the shortcut again to close.</p>
+        and Return, or click, to choose an item. Press Esc or the shortcut again to close.</p>
       <p>The shortcut works right away and needs no permission.</p>
     </section>
 
@@ -52,8 +52,10 @@
           <strong>Applications</strong> folder. If you got EveryClip from the Mac App Store,
           it is already installed.</li>
         <li>Open EveryClip from Applications. Its icon appears in the menu bar.</li>
-        <li>To let EveryClip paste for you, turn it on in <strong>System Settings › Privacy &amp;
-          Security › Accessibility</strong> when macOS asks, then choose <strong>Restart Now</strong>
+        <li>Choose what a click on an item does. <strong>Just Copy</strong> copies it, and you
+          press <kbd>⌘</kbd> <kbd>V</kbd>: no permission is needed. <strong>Paste
+          Automatically</strong> pastes it for you: turn on EveryClip in <strong>System Settings ›
+          Privacy &amp; Security › Accessibility</strong>, then choose <strong>Restart Now</strong>
           when EveryClip offers to restart (see <a href="#permissions">Permissions</a>).</li>
         <li>Optional: choose <strong>Open at Login</strong> from the EveryClip menu in the menu bar.</li>
       </ol>
@@ -63,19 +65,21 @@
     <section class="card" id="permissions">
       <h2>Permissions</h2>
       <h3>Accessibility</h3>
-      <p>EveryClip uses this permission for one thing only: to paste the item you choose, by
+      <p>This permission is optional: EveryClip asks for it only if you choose <strong>Paste
+        Automatically</strong>. EveryClip uses it for one thing only: to paste the item you choose, by
         pressing <kbd>⌘</kbd> <kbd>V</kbd> for you in the app you are using. It does not record
         what you type.</p>
       <p>macOS applies the permission the next time EveryClip opens, so EveryClip must be
         restarted after you turn it on. It offers to do this for you; if you choose
-        <strong>Later</strong>, choose <strong>Allow EveryClip to Paste…</strong> from its menu
-        when you are ready.</p>
+        <strong>Later</strong>, choose <strong>Paste Automatically</strong> from its menu
+        when you are ready. The checkmark next to <strong>Paste Automatically</strong> means that
+        pasting works. Choose it again to turn it off.</p>
       <p>Without the permission everything else works, including the shortcut: the item you
         choose is copied, and you paste it yourself with <kbd>⌘</kbd> <kbd>V</kbd>.</p>
       <h3>Screenshots</h3>
       <p>New screenshots that macOS saves as files are added to your clips. In the Mac App Store
         version this is off until you choose the folder where your screenshots are saved, with
-        <strong>Screenshots Off: Choose Folder…</strong> in the EveryClip menu.</p>
+        <strong>Screenshots Off: Choose Folder</strong> in the EveryClip menu.</p>
       <h3>Clipboard</h3>
       <p>EveryClip reads the clipboard to build your history. Content that password managers
         mark as confidential is not saved.</p>
@@ -90,22 +94,22 @@
           permission, even if EveryClip still appears switched on. Open
           <strong>System Settings › Privacy &amp; Security › Accessibility</strong>, select
           EveryClip, remove it with the <strong>–</strong> button, then choose
-          <strong>Allow EveryClip to Paste…</strong> from the EveryClip menu, switch it on again
-          and restart EveryClip. The shortcut keeps working in the meantime.</p>
+          <strong>Paste Automatically</strong> from the EveryClip menu, switch EveryClip on again
+          and restart it. The shortcut keeps working in the meantime.</p>
       </details>
 
       <details>
-        <summary>The menu bar icon shows a warning triangle.</summary>
-        <p>EveryClip can’t paste for you yet. Choose <strong>Allow EveryClip to Paste…</strong>
-          from its menu and turn EveryClip on in the Accessibility list. If it is already on,
-          restart EveryClip: the permission takes effect only after a restart.</p>
+        <summary>Can I change what a click does?</summary>
+        <p>Yes, at any time: choose <strong>Paste Automatically</strong> from the EveryClip menu in
+          the menu bar. With the checkmark, a click pastes the item. Without it, a click copies
+          the item.</p>
       </details>
 
       <details>
         <summary>Items are copied but not pasted.</summary>
-        <p>Pasting needs the Accessibility permission. Check that EveryClip is switched on
-          in the Accessibility list, that you restarted EveryClip after switching it on, and that
-          the app you are pasting into accepts <kbd>⌘</kbd> <kbd>V</kbd> at that moment.</p>
+        <p>Open the EveryClip menu. If <strong>Paste Automatically</strong> has no checkmark, choose
+          it: EveryClip guides you through what is missing, the permission or a restart. If it
+          has the checkmark, make sure that the app you are pasting into accepts <kbd>⌘</kbd> <kbd>V</kbd> at that moment.</p>
       </details>
 
       <details>
